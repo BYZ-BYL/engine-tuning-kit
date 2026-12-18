@@ -1,3 +1,8 @@
+<div align="center">
+  <strong>⚠️ Unofficial fork / shortcut — not the original author. All credit to the original project.</strong><br>
+  <strong>⚠️ 非官方 Fork / 快捷方式，本人非原作者，一切成果归原作者所有。</strong>
+</div>
+
 # 推理引擎调优知识库（Engine Tuning Kit）
 
 一套可迁移的 **LLM 推理引擎调优知识库**：包含通用方法论、可执行工具、专项技术方案与一个完整案例。
